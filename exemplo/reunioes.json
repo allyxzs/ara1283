@@ -1,0 +1,65 @@
+{
+  "meetings": [
+    {
+      "agenda": [
+        "Roadmap",
+        "Metrics",
+        "Blockers"
+      ],
+      "duration_min": 45,
+      "notes": [
+        "DECISION: ship onboarding v2 next Tuesday",
+        "ACTION: @ana prepare release notes by 2026-12-19",
+        "ACTION: @bruno review pricing page by 2026-12-15",
+        "ACTION: update the roadmap doc",
+        "RISK: payment provider sandbox is unstable",
+        "Who owns the beta invite list?"
+      ],
+      "participants": 6,
+      "recurrence": "weekly",
+      "title": "Weekly product sync"
+    },
+    {
+      "agenda": [
+        "Portfolio review"
+      ],
+      "duration_min": 90,
+      "notes": [
+        "DECISION: adopt the lime accent for dashboards",
+        "ACTION: @carla export icon set by 2026-12-22",
+        "Can we test with five users before Friday?"
+      ],
+      "participants": 14,
+      "recurrence": "biweekly",
+      "title": "Design critique"
+    },
+    {
+      "agenda": [
+        "Spend",
+        "Forecast",
+        "Hiring"
+      ],
+      "duration_min": 60,
+      "notes": [
+        "DECISION: freeze contractor budget until January",
+        "DECISION: move reporting to the 5th",
+        "ACTION: @diego send forecast sheet by 2026-12-18"
+      ],
+      "participants": 4,
+      "recurrence": "monthly",
+      "title": "Monthly budget review"
+    },
+    {
+      "agenda": [],
+      "duration_min": 30,
+      "notes": [
+        "ACTION: @elena publish postmortem by 2026-12-20",
+        "RISK: same failure mode on the backup region",
+        "Do we page the vendor tonight?"
+      ],
+      "participants": 9,
+      "recurrence": "once",
+      "title": "Ad-hoc incident call"
+    }
+  ]
+}
