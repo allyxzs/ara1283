@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" role="img" aria-label="Automated minutes per year by meeting">
+<rect width="880" height="420" fill="#0d1807"/><text x="40" y="46" font-family="monospace" font-size="23" font-weight="700" fill="#f2fbe4">ARA 1283 — Repetitive minutes automated / year</text>
+<text x="40" y="108" font-family="monospace" font-size="15" fill="#d9f99d">Weekly product sync</text><rect x="290" y="86" width="430.0" height="34" rx="9" fill="#a3e635"/><text x="732.0" y="108" font-family="monospace" font-size="15" font-weight="700" fill="#ffffff">1508 min (52x/yr)</text>
+<text x="40" y="180" font-family="monospace" font-size="15" fill="#d9f99d">Design critique</text><rect x="290" y="158" width="155.7" height="34" rx="9" fill="#a3e635"/><text x="457.7" y="180" font-family="monospace" font-size="15" font-weight="700" fill="#ffffff">546 min (26x/yr)</text>
+<text x="40" y="252" font-family="monospace" font-size="15" fill="#d9f99d">Monthly budget review</text><rect x="290" y="230" width="75.3" height="34" rx="9" fill="#a3e635"/><text x="377.3" y="252" font-family="monospace" font-size="15" font-weight="700" fill="#ffffff">264 min (12x/yr)</text>
+<text x="40" y="324" font-family="monospace" font-size="15" fill="#d9f99d">Ad-hoc incident call</text><rect x="290" y="302" width="5.1" height="34" rx="9" fill="#a3e635"/><text x="307.1" y="324" font-family="monospace" font-size="15" font-weight="700" fill="#ffffff">18 min (1x/yr)</text>
+</svg>
